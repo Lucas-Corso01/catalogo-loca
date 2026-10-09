@@ -1,0 +1,180 @@
+{
+  "build_manifest": {
+    "conversion_wiring": {
+      "primary_action": "whatsapp",
+      "number": "5554999393686",
+      "display_number": "(54) 9.9939-3686",
+      "message_template": "Olá! Gostaria de solicitar um orçamento para o equipamento: {equipamento}",
+      "locations": [
+        "Header ('Falar no WhatsApp')",
+        "Hero ('Falar no WhatsApp')",
+        "Catalog Item Card ('Solicitar orçamento')",
+        "Catalog Details Modal ('Solicitar orçamento')",
+        "Floating Action Button (WhatsApp)",
+        "Contact Section ('Chamar no WhatsApp')"
+      ]
+    },
+    "tone_tokens": {
+      "mode": "light",
+      "primary_accent": "#FFC107",
+      "secondary_accent": "#1E3A8A",
+      "dark_graphite": "#1F2937",
+      "off_white_bg": "#F9FAFB",
+      "font_headings": "Montserrat",
+      "font_body": "Inter",
+      "border_radius": "rounded-lg",
+      "spacing_scale": "generous",
+      "shadows": "soft"
+    },
+    "fabrication_guardrails": [
+      "NEVER display prices anywhere in the application.",
+      "All text MUST be in Brazilian Portuguese (pt-BR).",
+      "Do NOT invent client names, statistics, ratings, or awards unless provided.",
+      "Prices are explicitly forbidden; everything works via quotation request (WhatsApp)."
+    ],
+    "content_slots": [
+      {
+        "slot": "hero_title",
+        "text": "Máquinas e Equipamentos para Locação",
+        "source": "brief"
+      },
+      {
+        "slot": "hero_subtitle",
+        "text": "Equipamento revisado e pronto pra trabalhar. Atendemos Sarandi - RS e região.",
+        "source": "brief"
+      },
+      {
+        "slot": "differentials",
+        "text": "Equipamentos revisados; Atendimento rápido; Locação diária/semanal/quinzenal/mensal; Entrega disponível (sob consulta)",
+        "source": "brief"
+      },
+      {
+        "slot": "about_company",
+        "text": "A LOCA Equipamentos é referência em locação de máquinas para construção, jardinagem e serviços gerais em Sarandi e região. Trabalhamos com frota revisada para garantir a segurança e a produtividade da sua obra.",
+        "source": "brief"
+      }
+    ]
+  },
+  "typography": {
+    "families": {
+      "headings": "Montserrat, sans-serif",
+      "body": "Inter, sans-serif"
+    },
+    "hierarchy": {
+      "h1": "text-4xl sm:text-5xl lg:text-6xl font-black tracking-tighter text-slate-900",
+      "h2": "text-3xl sm:text-4xl font-bold tracking-tight text-slate-800",
+      "h3": "text-xl sm:text-2xl font-bold text-slate-800",
+      "body": "text-base text-slate-600 leading-relaxed",
+      "small": "text-sm text-slate-500 uppercase tracking-wider"
+    }
+  },
+  "colors": {
+    "primary": "bg-yellow-400 text-slate-900",
+    "primary_hover": "hover:bg-yellow-500",
+    "secondary": "bg-blue-800 text-white",
+    "secondary_hover": "hover:bg-blue-900",
+    "dark_bg": "bg-slate-900 text-white",
+    "card_bg": "bg-white border-slate-100",
+    "text_dark": "text-slate-900",
+    "text_muted": "text-slate-600"
+  },
+  "visual_enhancers": {
+    "shadows": "shadow-sm hover:shadow-md transition-shadow duration-300",
+    "borders": "border border-slate-200 rounded-xl",
+    "glassmorphism": "backdrop-blur-xl bg-white/90 border-b border-slate-200/50",
+    "hero_overlay": "bg-gradient-to-r from-slate-900/90 via-slate-900/70 to-transparent"
+  },
+  "components_needed": [
+    "Header (Fixed, Glassmorphism, Logo, Menu, WhatsApp Btn)",
+    "Hero (Dark Background, Image Overlay, 2 Buttons)",
+    "Differentials (4 items, Lucide Icons, Grid Layout)",
+    "Catalog (Search Input, Category Pills/Tabs, Equipment Grid, Pagination)",
+    "EquipmentCard (Image, Category Badge, Title, WhatsApp Btn)",
+    "EquipmentDetailsModal (Shadcn Dialog, Large Image, Specs, WhatsApp Btn)",
+    "HeavyMachinerySection (Different background, prominent call to action)",
+    "AboutSection (Image left, Text right)",
+    "ContactSection (Address, Phone, Email, Operating Hours)",
+    "Footer (Copyright, Simple links, Download PDF Catalog Btn)",
+    "FloatingWhatsAppButton (Fixed bottom-right, z-50)"
+  ],
+  "grids": {
+    "catalog_grid": "grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6",
+    "differentials_grid": "grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8",
+    "heavy_machinery_grid": "grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6"
+  },
+  "layouts": {
+    "container": "max-w-7xl mx-auto px-4 sm:px-6 lg:px-8",
+    "section_spacing": "py-16 md:py-24"
+  },
+  "motion": {
+    "hover_card": "transition-all duration-300 hover:-translate-y-1 hover:shadow-lg",
+    "button_hover": "transition-colors duration-200",
+    "tab_transition": "transition-all duration-200 ease-in-out"
+  },
+  "accessibility": {
+    "contrast_requirements": "Ensure text over yellow buttons is dark (slate-900). White text over yellow is not accessible.",
+    "focus_states": "focus:ring-2 focus:ring-yellow-400 focus:outline-none focus:ring-offset-2",
+    "aria_labels": "All WhatsApp buttons must have aria-label='Solicitar orçamento via WhatsApp'"
+  },
+  "image_urls": {
+    "logo": {
+      "url": "https://customer-assets-agu9un31.emergentagent.net/job_01dfdd6f-518f-4093-aed3-3ef2dfde7c1b/artifacts/f5de960827d78670_image.png",
+      "category": "header, footer"
+    },
+    "hero_bg": {
+      "url": "https://images.unsplash.com/photo-1603465410243-af3e840367dd?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2OTV8MHwxfHNlYXJjaHwzfHxjb25zdHJ1Y3Rpb24lMjBzaXRlJTIwZXF1aXBtZW50JTIwaGVyb3xlbnwwfHx8fDE3OTE1NTcwMjl8MA&ixlib=rb-4.1.0&q=85",
+      "category": "hero background"
+    },
+    "cat_domestico": {
+      "url": "https://images.unsplash.com/photo-1782235869457-069673be2dc3?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjAzMzl8MHwxfHNlYXJjaHwyfHxoaWdoJTIwcHJlc3N1cmUlMjB3YXNoZXIlMjB0b29sfGVufDB8fHx8MTc5MTU1NzAzMHww&ixlib=rb-4.1.0&q=85",
+      "category": "catalog domestic category"
+    },
+    "cat_eletricas": {
+      "url": "https://images.unsplash.com/photo-1590635023142-73c3d34f2805?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1NTZ8MHwxfHNlYXJjaHw0fHxwb3dlciUyMHRvb2xzJTIwZHJpbGx8ZW58MHx8fHwxNzkxNTU3MDMwfDA&ixlib=rb-4.1.0&q=85",
+      "category": "catalog electrical tools"
+    },
+    "cat_jardinagem": {
+      "url": "https://images.unsplash.com/photo-1590820292118-e256c3ac2676?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1NTJ8MHwxfHNlYXJjaHwzfHxsYXduJTIwbW93ZXIlMjBnYXJkZW5pbmd8ZW58MHx8fHwxNzkxNTU3MDI5fDA&ixlib=rb-4.1.0&q=85",
+      "category": "catalog gardening tools"
+    },
+    "cat_obras": {
+      "url": "https://images.unsplash.com/photo-1770822662967-7f66605f9103?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjAzNTl8MHwxfHNlYXJjaHw0fHxjb25jcmV0ZSUyMG1peGVyJTIwY29uc3RydWN0aW9ufGVufDB8fHx8MTc5MTU1NzAyOXww&ixlib=rb-4.1.0&q=85",
+      "category": "catalog construction tools"
+    },
+    "cat_pintura": {
+      "url": "https://images.unsplash.com/photo-1674485190969-4347f72aad0e?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjY2NzN8MHwxfHNlYXJjaHw0fHxwYWludCUyMHNwcmF5ZXIlMjB0b29sfGVufDB8fHx8MTc5MTU1NzAyOXww&ixlib=rb-4.1.0&q=85",
+      "category": "catalog painting tools"
+    },
+    "cat_ferramentas": {
+      "url": "https://images.pexels.com/photos/20791/pexels-photo.jpg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "category": "catalog accessories"
+    },
+    "cat_maquinas_pesadas": {
+      "url": "https://images.unsplash.com/photo-1575642975010-983c53b3eeb9?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NTYxODl8MHwxfHNlYXJjaHwzfHxiYWNraG9lJTIwbG9hZGVyJTIwaGVhdnklMjBlcXVpcG1lbnR8ZW58MHx8fHwxNzkxNTU3MDI5fDA&ixlib=rb-4.1.0&q=85",
+      "category": "heavy machinery section"
+    },
+    "about_image": {
+      "url": "https://images.unsplash.com/photo-1652396669401-db1bc4c4457d?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjAzNTl8MHwxfHNlYXJjaHwxfHxlcXVpcG1lbnQlMjByZW50YWwlMjBmbGVldHxlbnwwfHx8fDE3OTE1NTcwMjl8MA&ixlib=rb-4.1.0&q=85",
+      "category": "about section image"
+    }
+  },
+  "instructions_to_main_agent": [
+    "Build a robust equipment rental catalog.",
+    "NEVER hardcode prices. The conversion metric is opening WhatsApp to request a quote.",
+    "Use Montserrat for Headings, Inter for Body text.",
+    "Apply the vibrant yellow (#FFC107) for primary actions, royal blue (#1E3A8A) for secondary actions or accents, and dark graphite (#1F2937) for heavy contrast sections like the Hero.",
+    "Implement a Category filter in the Catalog section (Todos, Doméstico, Elétricas, Jardinagem, Obras, Pintura, Ferramentas e Acessórios) that dynamically filters the grid.",
+    "Separate 'Máquinas Pesadas e Serviços' into its own distinct section outside the standard grid, as it represents high-ticket items.",
+    "Cards should have light rounded borders, soft shadows, and a subtle upward shift on hover.",
+    "Add a fixed 'Floating WhatsApp Button' at the bottom right of the screen at all times.",
+    "All interactive elements must include `data-testid`."
+  ],
+  "UNIVERSAL_GUIDELINES_FOR_MAIN_AGENT": [
+    "Prioritize using pre-existing components from src/components/ui when applicable.",
+    "Do not apply `transition: all` universally. Target specific properties.",
+    "Do not center align the `.App` container.",
+    "Use glass-morphism effects with backdrop filters for sticky headers.",
+    "Ensure generous padding (`py-16` or `py-24`) between sections.",
+    "NEVER use generic placeholder URLs for images. Use the provided image_urls."
+  ]
+}
