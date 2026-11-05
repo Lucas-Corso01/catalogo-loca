@@ -16,17 +16,17 @@ export const Header = () => {
   return (
     <header
       data-testid="header"
-      className="fixed top-0 inset-x-0 z-40 bg-white/90 backdrop-blur-xl border-b border-slate-200/60"
+      className="fixed top-0 inset-x-0 z-40 bg-[#FFC107] border-b border-[#E0A800] shadow-md"
     >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="flex items-center justify-between h-16">
+        <div className="flex items-center justify-between h-20">
           <a href="#inicio" className="flex items-center gap-3" data-testid="header-logo-link">
             <img
               src="/assets/logo.png"
               alt="LOCA Equipamentos"
-              className="h-10 w-10 rounded-lg object-cover shadow-sm"
+              className="h-14 w-14 rounded-xl object-cover shadow-lg ring-2 ring-slate-900/20"
             />
-            <span className="font-heading font-extrabold text-lg leading-tight text-slate-900">
+            <span className="font-heading font-extrabold text-xl leading-tight text-slate-900">
               LOCA <span className="text-blue-900">Equipamentos</span>
             </span>
           </a>
@@ -37,7 +37,7 @@ export const Header = () => {
                 key={l.href}
                 href={l.href}
                 data-testid={`nav-link-${l.label.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '')}`}
-                className="text-sm font-medium text-slate-600 hover:text-slate-900 transition-colors duration-200"
+                className="text-sm font-bold text-slate-800 hover:text-slate-950 transition-colors duration-200"
               >
                 {l.label}
               </a>
@@ -51,9 +51,9 @@ export const Header = () => {
               rel="noopener noreferrer"
               data-testid="header-whatsapp-btn"
               aria-label="Falar no WhatsApp"
-              className="hidden sm:inline-flex items-center gap-2 rounded-lg bg-[#FFC107] px-4 py-2 text-sm font-bold text-slate-900 shadow-sm hover:bg-[#E6AC00] transition-colors duration-200"
+              className="hidden sm:inline-flex items-center gap-2 rounded-lg bg-slate-900 px-4 py-2.5 text-sm font-bold text-white shadow-sm hover:bg-slate-800 transition-colors duration-200"
             >
-              <WhatsAppIcon className="h-4 w-4" />
+              <WhatsAppIcon className="h-4 w-4 text-[#FFC107]" />
               WhatsApp
             </a>
             <button
@@ -61,7 +61,7 @@ export const Header = () => {
               data-testid="header-menu-toggle"
               aria-label="Abrir menu"
               onClick={() => setAberto((v) => !v)}
-              className="md:hidden inline-flex items-center justify-center rounded-lg p-2 text-slate-700 hover:bg-slate-100 transition-colors duration-200"
+              className="md:hidden inline-flex items-center justify-center rounded-lg p-2 text-slate-900 hover:bg-[#E0A800] transition-colors duration-200"
             >
               {aberto ? <X className="h-6 w-6" /> : <Menu className="h-6 w-6" />}
             </button>

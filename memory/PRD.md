@@ -19,6 +19,7 @@ Site/catálogo digital profissional de máquinas e equipamentos para locação d
 - Backend FastAPI mantido apenas com endpoints padrão (não há dados dinâmicos; catálogo é estático).
 
 ## Implementado (09/10/2026)
+- [x] Header fixo amarelo (#FFC107) com logo oficial em destaque (h-14, ring, sombra) e botão WhatsApp grafite — pedido do usuário
 - [x] Catálogo completo: 91 equipamentos em 6 categorias + 6 serviços de máquinas pesadas (nomes exatos do brief)
 - [x] Busca com normalização de acentos + filtros por categoria + contador de resultados + estado vazio
 - [x] Modal de detalhes por equipamento (shadcn Dialog)
