@@ -62,6 +62,8 @@ PROMPTS = {
     "martelo-rompedor": "A heavy electric demolition breaker hammer, black and yellow. " + STYLE,
     "motobomba": "A gasoline water pump with red frame and black engine. " + STYLE,
     "perfurador-solo": "A gasoline earth auger post hole digger with large drill bit, two handles. " + STYLE,
+    "cortador-parede": "A handheld gasoline cut-off saw (power cutter) with 350mm diamond disc, orange and black. " + STYLE,
+    "guincho-coluna": "An electric column hoist winch for construction with steel arm and cable. " + STYLE,
     "cortador-asfalto": "A walk-behind asphalt floor saw cutter with diamond blade and water tank, gasoline engine. " + STYLE,
     "politriz-piso": "A floor polishing machine for concrete floors with handle, 220V electric. " + STYLE,
     "alisadora": "A walk-behind power trowel concrete finishing machine with ring guard, Honda engine. " + STYLE,

@@ -20,6 +20,7 @@ Site/catálogo digital profissional de máquinas e equipamentos para locação d
 
 ## Implementado (09/10/2026)
 - [x] Header fixo amarelo (#FFC107) com logo oficial em destaque (h-14, ring, sombra) e botão WhatsApp grafite — pedido do usuário
+- [x] Catálogo sincronizado com a tabela oficial do cliente (09/10/2026): adicionados Gerador GG 10000 DTF Kawashima, Guincho de Coluna H-A 107-1 2100W e Cortador de Parede TS 420 Stihl — total 94 equipamentos + 6 serviços pesados. Preços da tabela NÃO entram no site (regra do brief)
 - [x] Catálogo completo: 91 equipamentos em 6 categorias + 6 serviços de máquinas pesadas (nomes exatos do brief)
 - [x] Busca com normalização de acentos + filtros por categoria + contador de resultados + estado vazio
 - [x] Modal de detalhes por equipamento (shadcn Dialog)
