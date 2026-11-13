@@ -1,0 +1,542 @@
+[
+ {
+  "pagina": 0,
+  "legenda": "LAVADORA 4400 BUFFALO 15CV GASOLINA",
+  "norm": "lavadora 4400 buffalo 15cv gasolina",
+  "arquivo": "/assets/reais/lavadora-4400-buffalo-15cv-gasolina.jpg"
+ },
+ {
+  "pagina": 1,
+  "legenda": "ANDAIME TUBULAR 1,0 X1,5 M GALVANIZADO",
+  "norm": "andaime tubular 1 0 x1 5 m galvanizado",
+  "arquivo": "/assets/reais/andaime-tubular-1-0-x1-5-m-galvanizado.jpg"
+ },
+ {
+  "pagina": 2,
+  "legenda": "PISO PARA ANDAIME 0,37 X 1,5M GALVANIZADO",
+  "norm": "piso para andaime 0 37 x 1 5m galvanizado",
+  "arquivo": "/assets/reais/piso-para-andaime-0-37-x-1-5m-galvanizado.jpg"
+ },
+ {
+  "pagina": 3,
+  "legenda": "DIAGONAL 2,18 P/ANDAIME TUBULAR 1,0 X 1,54M LB",
+  "norm": "diagonal 2 18 p andaime tubular 1 0 x 1 54m lb",
+  "arquivo": "/assets/reais/diagonal-2-18-p-andaime-tubular-1-0-x-1-54m-lb.jpg"
+ },
+ {
+  "pagina": 4,
+  "legenda": "CONJUNTO GUARDA CORPO 1,00 X 1,50 M P/ANDAIME LB",
+  "norm": "conjunto guarda corpo 1 00 x 1 50 m p andaime lb",
+  "arquivo": "/assets/reais/conjunto-guarda-corpo-1-00-x-1-50-m-p-andaime-lb.jpg"
+ },
+ {
+  "pagina": 5,
+  "legenda": "RODIZIO 6 EMBORRACHADO 90MM UP EQUIP.",
+  "norm": "rodizio 6 emborrachado 90mm up equip",
+  "arquivo": "/assets/reais/rodizio-6-emborrachado-90mm-up-equip.jpg"
+ },
+ {
+  "pagina": 6,
+  "legenda": "SAPATA AJUSTAVEL 15X15 45CM P/ANDAIME",
+  "norm": "sapata ajustavel 15x15 45cm p andaime",
+  "arquivo": "/assets/reais/sapata-ajustavel-15x15-45cm-p-andaime.jpg"
+ },
+ {
+  "pagina": 7,
+  "legenda": "MOTOSSERA MS 170 STIHL",
+  "norm": "motossera ms 170 stihl",
+  "arquivo": "/assets/reais/motossera-ms-170-stihl.jpg"
+ },
+ {
+  "pagina": 8,
+  "legenda": "LAVADORA BUFFALO BFG3000 GASOLINA 7HP",
+  "norm": "lavadora buffalo bfg3000 gasolina 7hp",
+  "arquivo": "/assets/reais/lavadora-buffalo-bfg3000-gasolina-7hp.jpg"
+ },
+ {
+  "pagina": 9,
+  "legenda": "ASPIRADOR DE PO E AGUA 22LT 1100W DWV106",
+  "norm": "aspirador de po e agua 22lt 1100w dwv106",
+  "arquivo": "/assets/reais/aspirador-de-po-e-agua-22lt-1100w-dwv106.jpg"
+ },
+ {
+  "pagina": 10,
+  "legenda": "ESMERILHADEIRA ANG. 7\" DWE 491",
+  "norm": "esmerilhadeira ang 7 dwe 491",
+  "arquivo": "/assets/reais/esmerilhadeira-ang-7-dwe-491.jpg"
+ },
+ {
+  "pagina": 11,
+  "legenda": "ESMERILHADEIRA ANG. PEQUENA 4 1/2\" 800W DWE 4020",
+  "norm": "esmerilhadeira ang pequena 4 1 2 800w dwe 4020",
+  "arquivo": "/assets/reais/esmerilhadeira-ang-pequena-4-1-2-800w-dwe-4020.jpg"
+ },
+ {
+  "pagina": 12,
+  "legenda": "FURADEIRA IMP.1/2\" DWD502",
+  "norm": "furadeira imp 1 2 dwd502",
+  "arquivo": "/assets/reais/furadeira-imp-1-2-dwd502.jpg"
+ },
+ {
+  "pagina": 13,
+  "legenda": "LIXADEIRA DE CINTA 900W 220V SB90",
+  "norm": "lixadeira de cinta 900w 220v sb90",
+  "arquivo": "/assets/reais/lixadeira-de-cinta-900w-220v-sb90.jpg"
+ },
+ {
+  "pagina": 14,
+  "legenda": "LIXADEIRA ORBITAL 1 4\" DE FOLHA",
+  "norm": "lixadeira orbital 1 4 de folha",
+  "arquivo": "/assets/reais/lixadeira-orbital-1-4-de-folha.jpg"
+ },
+ {
+  "pagina": 15,
+  "legenda": "LIXADEIRA ORBITAL 280W 1/3 FOLHA SS28",
+  "norm": "lixadeira orbital 280w 1 3 folha ss28",
+  "arquivo": "/assets/reais/lixadeira-orbital-280w-1-3-folha-ss28.jpg"
+ },
+ {
+  "pagina": 16,
+  "legenda": "LIXADEIRA ROTO ORBITAL 5\"",
+  "norm": "lixadeira roto orbital 5",
+  "arquivo": "/assets/reais/lixadeira-roto-orbital-5.jpg"
+ },
+ {
+  "pagina": 17,
+  "legenda": "PARAF/FURA 20V MAX LITIO 2BAT 20V DCD7781",
+  "norm": "paraf fura 20v max litio 2bat 20v dcd7781",
+  "arquivo": "/assets/reais/paraf-fura-20v-max-litio-2bat-20v-dcd7781.jpg"
+ },
+ {
+  "pagina": 18,
+  "legenda": "PLAINA 1.5 A 1.6mm",
+  "norm": "plaina 1 5 a 1 6mm",
+  "arquivo": "/assets/reais/plaina-1-5-a-1-6mm.jpg"
+ },
+ {
+  "pagina": 18,
+  "legenda": "POLITRIZ LIXADEIRA 7\"/9\" 1250W DWP849",
+  "norm": "politriz lixadeira 7 9 1250w dwp849",
+  "arquivo": "/assets/reais/politriz-lixadeira-7-9-1250w-dwp849.jpg"
+ },
+ {
+  "pagina": 19,
+  "legenda": "SERRA CIRCULAR 7 1/4\" 1400W DWE 560",
+  "norm": "serra circular 7 1 4 1400w dwe 560",
+  "arquivo": "/assets/reais/serra-circular-7-1-4-1400w-dwe-560.jpg"
+ },
+ {
+  "pagina": 20,
+  "legenda": "SERRA CORTE RAPIDO 14\" 2300W (3 55mm)",
+  "norm": "serra corte rapido 14 2300w 3 55mm",
+  "arquivo": "/assets/reais/serra-corte-rapido-14-2300w-3-55mm.jpg"
+ },
+ {
+  "pagina": 21,
+  "legenda": "SERRA ESQUADRIA DE 10\" 1650W (2 54mm)",
+  "norm": "serra esquadria de 10 1650w 2 54mm",
+  "arquivo": "/assets/reais/serra-esquadria-de-10-1650w-2-54mm.jpg"
+ },
+ {
+  "pagina": 22,
+  "legenda": "SERRA MARMORE 125mm 1400W",
+  "norm": "serra marmore 125mm 1400w",
+  "arquivo": "/assets/reais/serra-marmore-125mm-1400w.jpg"
+ },
+ {
+  "pagina": 23,
+  "legenda": "SERRA TICO TICO ORBITAL 650W",
+  "norm": "serra tico tico orbital 650w",
+  "arquivo": "/assets/reais/serra-tico-tico-orbital-650w.jpg"
+ },
+ {
+  "pagina": 24,
+  "legenda": "CORTADOR DE GRAMA BFG53 3RODA BUFFALO 6,5HP",
+  "norm": "cortador de grama bfg53 3roda buffalo 6 5hp",
+  "arquivo": "/assets/reais/cortador-de-grama-bfg53-3roda-buffalo-6-5hp.jpg"
+ },
+ {
+  "pagina": 25,
+  "legenda": "CORTADOR DE GRAMA TOYAMA 4HP GASOLINA",
+  "norm": "cortador de grama toyama 4hp gasolina",
+  "arquivo": "/assets/reais/cortador-de-grama-toyama-4hp-gasolina.jpg"
+ },
+ {
+  "pagina": 26,
+  "legenda": "CORTADOR GRAMA BFG40R BUFFALO 4,0HP GASOLINA",
+  "norm": "cortador grama bfg40r buffalo 4 0hp gasolina",
+  "arquivo": "/assets/reais/cortador-grama-bfg40r-buffalo-4-0hp-gasolina.jpg"
+ },
+ {
+  "pagina": 27,
+  "legenda": "CORTADOR GRAMA BFGT53 BUFFALO 6,5HP TRACIONADO",
+  "norm": "cortador grama bfgt53 buffalo 6 5hp tracionado",
+  "arquivo": "/assets/reais/cortador-grama-bfgt53-buffalo-6-5hp-tracionado.jpg"
+ },
+ {
+  "pagina": 28,
+  "legenda": "PODADOR DE LANCA BFG 26 2T",
+  "norm": "podador de lanca bfg 26 2t",
+  "arquivo": "/assets/reais/podador-de-lanca-bfg-26-2t.jpg"
+ },
+ {
+  "pagina": 29,
+  "legenda": "RACHADOR DE LENHA HORIZONTAL 13 TONELADAS",
+  "norm": "rachador de lenha horizontal 13 toneladas",
+  "arquivo": "/assets/reais/rachador-de-lenha-horizontal-13-toneladas.jpg"
+ },
+ {
+  "pagina": 30,
+  "legenda": "ROCADEIRA STIHL FS 291",
+  "norm": "rocadeira stihl fs 291",
+  "arquivo": "/assets/reais/rocadeira-stihl-fs-291.jpg"
+ },
+ {
+  "pagina": 31,
+  "legenda": "SOPRADOR BFG 260 SB 2T",
+  "norm": "soprador bfg 260 sb 2t",
+  "arquivo": "/assets/reais/soprador-bfg-260-sb-2t.jpg"
+ },
+ {
+  "pagina": 32,
+  "legenda": "SOPRADOR COSTAL BFG 600 2T",
+  "norm": "soprador costal bfg 600 2t",
+  "arquivo": "/assets/reais/soprador-costal-bfg-600-2t.jpg"
+ },
+ {
+  "pagina": 33,
+  "legenda": "ESCORA METALICA 1,7-3,00M 48/40 1,8MM GALV",
+  "norm": "escora metalica 1 7 3 00m 48 40 1 8mm galv",
+  "arquivo": "/assets/reais/escora-metalica-1-7-3-00m-48-40-1-8mm-galv.jpg"
+ },
+ {
+  "pagina": 34,
+  "legenda": "ESCORA METALICA 2,2-4,0M 56/48 2MM GALV",
+  "norm": "escora metalica 2 2 4 0m 56 48 2mm galv",
+  "arquivo": "/assets/reais/escora-metalica-2-2-4-0m-56-48-2mm-galv.jpg"
+ },
+ {
+  "pagina": 35,
+  "legenda": "BETONEIRA 250L RENTAL C/MOTOR MONO 1CV 220V",
+  "norm": "betoneira 250l rental c motor mono 1cv 220v",
+  "arquivo": "/assets/reais/betoneira-250l-rental-c-motor-mono-1cv-220v.jpg"
+ },
+ {
+  "pagina": 36,
+  "legenda": "BETONEIRA 400L RENTAL MAX C/MOTOR MONO 2CV 220v",
+  "norm": "betoneira 400l rental max c motor mono 2cv 220v",
+  "arquivo": "/assets/reais/betoneira-400l-rental-max-c-motor-mono-2cv-220v.jpg"
+ },
+ {
+  "pagina": 37,
+  "legenda": "COMPACTADOR DE SOLO BFG 75B",
+  "norm": "compactador de solo bfg 75b",
+  "arquivo": "/assets/reais/compactador-de-solo-bfg-75b.jpg"
+ },
+ {
+  "pagina": 38,
+  "legenda": "PLACA VIBRATORIA BFG60 BUFALO 6,5HP GASOLINA",
+  "norm": "placa vibratoria bfg60 bufalo 6 5hp gasolina",
+  "arquivo": "/assets/reais/placa-vibratoria-bfg60-bufalo-6-5hp-gasolina.jpg"
+ },
+ {
+  "pagina": 39,
+  "legenda": "VIBRADOR DE CONCRETO 2,5M 220V",
+  "norm": "vibrador de concreto 2 5m 220v",
+  "arquivo": "/assets/reais/vibrador-de-concreto-2-5m-220v.jpg"
+ },
+ {
+  "pagina": 40,
+  "legenda": "REGUA VIBRATORIA NIVELADORA - 2.4M BUFFALO C/MOT GASOLINA",
+  "norm": "regua vibratoria niveladora 2 4m buffalo c mot gasolina",
+  "arquivo": "/assets/reais/regua-vibratoria-niveladora-2-4m-buffalo-c-mot-gasolina.jpg"
+ },
+ {
+  "pagina": 41,
+  "legenda": "GERADOR BFGE 13.000KVA BUFALO GASOLINA",
+  "norm": "gerador bfge 13 000kva bufalo gasolina",
+  "arquivo": "/assets/reais/gerador-bfge-13-000kva-bufalo-gasolina.jpg"
+ },
+ {
+  "pagina": 42,
+  "legenda": "GERADOR BFGE 6.500KVA BUFALO DIESEL",
+  "norm": "gerador bfge 6 500kva bufalo diesel",
+  "arquivo": "/assets/reais/gerador-bfge-6-500kva-bufalo-diesel.jpg"
+ },
+ {
+  "pagina": 43,
+  "legenda": "GERADOR GG 10000 DTF KAWASHIMA GASOLINA",
+  "norm": "gerador gg 10000 dtf kawashima gasolina",
+  "arquivo": "/assets/reais/gerador-gg-10000-dtf-kawashima-gasolina.jpg"
+ },
+ {
+  "pagina": 44,
+  "legenda": "GUINCHO DE COLUNA H-A 107-1 2100W",
+  "norm": "guincho de coluna h a 107 1 2100w",
+  "arquivo": "/assets/reais/guincho-de-coluna-h-a-107-1-2100w.jpg"
+ },
+ {
+  "pagina": 45,
+  "legenda": "MARTELETE SDS PLUS 800W + KITBOX",
+  "norm": "martelete sds plus 800w kitbox",
+  "arquivo": "/assets/reais/martelete-sds-plus-800w-kitbox.jpg"
+ },
+ {
+  "pagina": 46,
+  "legenda": "MARTELO ROMPEDOR 10KG ELETROPNEUMATICO D25899K",
+  "norm": "martelo rompedor 10kg eletropneumatico d25899k",
+  "arquivo": "/assets/reais/martelo-rompedor-10kg-eletropneumatico-d25899k.jpg"
+ },
+ {
+  "pagina": 46,
+  "legenda": "MARTELO ROMPEDOR 15KG SDS MAX D25966",
+  "norm": "martelo rompedor 15kg sds max d25966",
+  "arquivo": "/assets/reais/martelo-rompedor-15kg-sds-max-d25966.jpg"
+ },
+ {
+  "pagina": 47,
+  "legenda": "MARTELO ROMPEDOR SDS MAX 1050W 5KG D5810",
+  "norm": "martelo rompedor sds max 1050w 5kg d5810",
+  "arquivo": "/assets/reais/martelo-rompedor-sds-max-1050w-5kg-d5810.jpg"
+ },
+ {
+  "pagina": 48,
+  "legenda": "MARTELO ROMPEDOR SDS MAX 1500W 8KG D5733",
+  "norm": "martelo rompedor sds max 1500w 8kg d5733",
+  "arquivo": "/assets/reais/martelo-rompedor-sds-max-1500w-8kg-d5733.jpg"
+ },
+ {
+  "pagina": 49,
+  "legenda": "MARTELO ROMPEDOR WOKER 6KG 15JA",
+  "norm": "martelo rompedor woker 6kg 15ja",
+  "arquivo": "/assets/reais/martelo-rompedor-woker-6kg-15ja.jpg"
+ },
+ {
+  "pagina": 50,
+  "legenda": "MOTO BOMBA 7.0cv GASOLINA",
+  "norm": "moto bomba 7 0cv gasolina",
+  "arquivo": "/assets/reais/moto-bomba-7-0cv-gasolina.jpg"
+ },
+ {
+  "pagina": 51,
+  "legenda": "PERFURADOR DE SOLO BUFFALO BFG520",
+  "norm": "perfurador de solo buffalo bfg520",
+  "arquivo": "/assets/reais/perfurador-de-solo-buffalo-bfg520.jpg"
+ },
+ {
+  "pagina": 52,
+  "legenda": "PERFURADOR DE SOLO KAWASCHIMA RD52",
+  "norm": "perfurador de solo kawaschima rd52",
+  "arquivo": "/assets/reais/perfurador-de-solo-kawaschima-rd52.jpg"
+ },
+ {
+  "pagina": 53,
+  "legenda": "CORTADOR DE PAREDE TS 420 STHIL",
+  "norm": "cortador de parede ts 420 sthil",
+  "arquivo": "/assets/reais/cortador-de-parede-ts-420-sthil.jpg"
+ },
+ {
+  "pagina": 54,
+  "legenda": "CORTADOR DE ASFALTO 400MM WEBER GASOLINA13CV",
+  "norm": "cortador de asfalto 400mm weber gasolina13cv",
+  "arquivo": "/assets/reais/cortador-de-asfalto-400mm-weber-gasolina13cv.jpg"
+ },
+ {
+  "pagina": 55,
+  "legenda": "POLITRIZ DE PISOS/CANTOS FP3 EBERLE 4 CV - 220V",
+  "norm": "politriz de pisos cantos fp3 eberle 4 cv 220v",
+  "arquivo": "/assets/reais/politriz-de-pisos-cantos-fp3-eberle-4-cv-220v.jpg"
+ },
+ {
+  "pagina": 56,
+  "legenda": "INSERTO DIAMANTADO 36 AR SUPER",
+  "norm": "inserto diamantado 36 ar super",
+  "arquivo": "/assets/reais/inserto-diamantado-36-ar-super.jpg"
+ },
+ {
+  "pagina": 57,
+  "legenda": "ALISADORA DE SUPERFICIE SIMPLES GX270 HONDA",
+  "norm": "alisadora de superficie simples gx270 honda",
+  "arquivo": "/assets/reais/alisadora-de-superficie-simples-gx270-honda.jpg"
+ },
+ {
+  "pagina": 58,
+  "legenda": "ESCADA EXTENSIVA 6,00A10,80MTS",
+  "norm": "escada extensiva 6 00a10 80mts",
+  "arquivo": "/assets/reais/escada-extensiva-6-00a10-80mts.jpg"
+ },
+ {
+  "pagina": 59,
+  "legenda": "MAQUINA DE PINTURA AIRLESS LYNUS 1000W 220V",
+  "norm": "maquina de pintura airless lynus 1000w 220v",
+  "arquivo": "/assets/reais/maquina-de-pintura-airless-lynus-1000w-220v.jpg"
+ },
+ {
+  "pagina": 60,
+  "legenda": "COMPRESSOR MOTOMIL 10PL/100L MONOFASICO",
+  "norm": "compressor motomil 10pl 100l monofasico",
+  "arquivo": "/assets/reais/compressor-motomil-10pl-100l-monofasico.jpg"
+ },
+ {
+  "pagina": 61,
+  "legenda": "PONTEIRO SEXTAVADO 17mm 280mm",
+  "norm": "ponteiro sextavado 17mm 280mm",
+  "arquivo": "/assets/reais/ponteiro-sextavado-17mm-280mm.jpg"
+ },
+ {
+  "pagina": 62,
+  "legenda": "TALHADEIRA SDS-PLUS 250mm x 20mm",
+  "norm": "talhadeira sds plus 250mm x 20mm",
+  "arquivo": "/assets/reais/talhadeira-sds-plus-250mm-x-20mm.jpg"
+ },
+ {
+  "pagina": 63,
+  "legenda": "TALHADEIRA SDS-PLUS 250mm x 40mm",
+  "norm": "talhadeira sds plus 250mm x 40mm",
+  "arquivo": "/assets/reais/talhadeira-sds-plus-250mm-x-40mm.jpg"
+ },
+ {
+  "pagina": 64,
+  "legenda": "TALHADEIRA SEXT.17mm 20m m X 280mm",
+  "norm": "talhadeira sext 17mm 20m m x 280mm",
+  "arquivo": "/assets/reais/talhadeira-sext-17mm-20m-m-x-280mm.jpg"
+ },
+ {
+  "pagina": 65,
+  "legenda": "TALHADEIRA 1 1/2\"x20\" ENC.SEXT.1 1/8\"",
+  "norm": "talhadeira 1 1 2 x20 enc sext 1 1 8",
+  "arquivo": "/assets/reais/talhadeira-1-1-2-x20-enc-sext-1-1-8.jpg"
+ },
+ {
+  "pagina": 66,
+  "legenda": "TALHADEIRA SDS MAX 400x 25mm",
+  "norm": "talhadeira sds max 400x 25mm",
+  "arquivo": "/assets/reais/talhadeira-sds-max-400x-25mm.jpg"
+ },
+ {
+  "pagina": 67,
+  "legenda": "5 DISCOS LIXA 5\" SORTIDO S 8F",
+  "norm": "5 discos lixa 5 sortido s 8f",
+  "arquivo": "/assets/reais/5-discos-lixa-5-sortido-s-8f.jpg"
+ },
+ {
+  "pagina": 68,
+  "legenda": "BROCA SDS MAX 18X340 4 CORTANTES",
+  "norm": "broca sds max 18x340 4 cortantes",
+  "arquivo": "/assets/reais/broca-sds-max-18x340-4-cortantes.jpg"
+ },
+ {
+  "pagina": 69,
+  "legenda": "BROCA SDS MAX 24X340 4 CORTANTES",
+  "norm": "broca sds max 24x340 4 cortantes",
+  "arquivo": "/assets/reais/broca-sds-max-24x340-4-cortantes.jpg"
+ },
+ {
+  "pagina": 70,
+  "legenda": "BROCA SDS PLUS 14MM X 160MM X 85MM",
+  "norm": "broca sds plus 14mm x 160mm x 85mm",
+  "arquivo": "/assets/reais/broca-sds-plus-14mm-x-160mm-x-85mm.jpg"
+ },
+ {
+  "pagina": 71,
+  "legenda": "BROCA SDS PLUS 20MM X 210MM X 120MM",
+  "norm": "broca sds plus 20mm x 210mm x 120mm",
+  "arquivo": "/assets/reais/broca-sds-plus-20mm-x-210mm-x-120mm.jpg"
+ },
+ {
+  "pagina": 72,
+  "legenda": "BROCA SDS PLUS 6MM X 160MM X 90MM",
+  "norm": "broca sds plus 6mm x 160mm x 90mm",
+  "arquivo": "/assets/reais/broca-sds-plus-6mm-x-160mm-x-90mm.jpg"
+ },
+ {
+  "pagina": 73,
+  "legenda": "BROCA SDS PLUS 8MM X 210MM X 140MM",
+  "norm": "broca sds plus 8mm x 210mm x 140mm",
+  "arquivo": "/assets/reais/broca-sds-plus-8mm-x-210mm-x-140mm.jpg"
+ },
+ {
+  "pagina": 74,
+  "legenda": "CJ BROCA MD STANLEY 5P 4A10 MM BL",
+  "norm": "cj broca md stanley 5p 4a10 mm bl",
+  "arquivo": "/assets/reais/cj-broca-md-stanley-5p-4a10-mm-bl.jpg"
+ },
+ {
+  "pagina": 75,
+  "legenda": "CJ BROCA STANLEY 7 P 2.00 A 6.00 MM BL",
+  "norm": "cj broca stanley 7 p 2 00 a 6 00 mm bl",
+  "arquivo": "/assets/reais/cj-broca-stanley-7-p-2-00-a-6-00-mm-bl.jpg"
+ },
+ {
+  "pagina": 76,
+  "legenda": "DISCO CORTE INOX FERRO 4 1/2\"",
+  "norm": "disco corte inox ferro 4 1 2",
+  "arquivo": "/assets/reais/disco-corte-inox-ferro-4-1-2.jpg"
+ },
+ {
+  "pagina": 77,
+  "legenda": "DISCO CORTE INOX FERRO 7\"",
+  "norm": "disco corte inox ferro 7",
+  "arquivo": "/assets/reais/disco-corte-inox-ferro-7.jpg"
+ },
+ {
+  "pagina": 78,
+  "legenda": "DISCO CORTE INOX FERRO 9\"",
+  "norm": "disco corte inox ferro 9",
+  "arquivo": "/assets/reais/disco-corte-inox-ferro-9.jpg"
+ },
+ {
+  "pagina": 79,
+  "legenda": "DISCO DIAMANTADO 4\" CONTINUO",
+  "norm": "disco diamantado 4 continuo",
+  "arquivo": "/assets/reais/disco-diamantado-4-continuo.jpg"
+ },
+ {
+  "pagina": 80,
+  "legenda": "DISCO DIAMANTADO 4\"SEGMENTADO",
+  "norm": "disco diamantado 4 segmentado",
+  "arquivo": "/assets/reais/disco-diamantado-4-segmentado.jpg"
+ },
+ {
+  "pagina": 81,
+  "legenda": "DISCO DIAMANTADO 4\" TURBO",
+  "norm": "disco diamantado 4 turbo",
+  "arquivo": "/assets/reais/disco-diamantado-4-turbo.jpg"
+ },
+ {
+  "pagina": 82,
+  "legenda": "JOGO LAMINAS SERRA T.TIC O 16 PCS STANLEY",
+  "norm": "jogo laminas serra t tic o 16 pcs stanley",
+  "arquivo": "/assets/reais/jogo-laminas-serra-t-tic-o-16-pcs-stanley.jpg"
+ },
+ {
+  "pagina": 82,
+  "legenda": "LAM S SABRE 6\"X24DPP",
+  "norm": "lam s sabre 6 x24dpp",
+  "arquivo": "/assets/reais/lam-s-sabre-6-x24dpp.jpg"
+ },
+ {
+  "pagina": 83,
+  "legenda": "LAMINA DE SERRA CIRCULAR 7-1/4\" 24DENTE",
+  "norm": "lamina de serra circular 7 1 4 24dente",
+  "arquivo": "/assets/reais/lamina-de-serra-circular-7-1-4-24dente.jpg"
+ },
+ {
+  "pagina": 84,
+  "legenda": "LAMINA S.S.6\" MADEIRA",
+  "norm": "lamina s s 6 madeira",
+  "arquivo": "/assets/reais/lamina-s-s-6-madeira.jpg"
+ },
+ {
+  "pagina": 85,
+  "legenda": "PONTA PH2 3-1/2Pol ELITE SERIES",
+  "norm": "ponta ph2 3 1 2pol elite series",
+  "arquivo": "/assets/reais/ponta-ph2-3-1-2pol-elite-series.jpg"
+ },
+ {
+  "pagina": 86,
+  "legenda": "PONTEIRA SDS MAX 280mm",
+  "norm": "ponteira sds max 280mm",
+  "arquivo": "/assets/reais/ponteira-sds-max-280mm.jpg"
+ }
+]

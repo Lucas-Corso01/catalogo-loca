@@ -19,13 +19,13 @@ const CardPesada = ({ item, index }) => {
       data-testid={`pesada-card-${index}`}
       className="flex flex-col overflow-hidden rounded-xl border border-white/10 bg-slate-800/60 transition-all duration-300 hover:-translate-y-1 hover:shadow-xl"
     >
-      <div className="h-40 w-full overflow-hidden bg-slate-700">
+      <div className="h-40 w-full overflow-hidden bg-white">
         <img
           src={fontes[indice]}
           onError={proxima}
           alt={item.nome}
           loading="lazy"
-          className="h-full w-full object-cover"
+          className="h-full w-full object-contain"
         />
       </div>
       <div className="flex flex-1 flex-col p-5">

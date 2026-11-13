@@ -277,12 +277,17 @@ export const EQUIPAMENTOS = [
 export const nomeCategoria = (id) =>
   CATEGORIAS.find((c) => c.id === id)?.nome ?? id;
 
-// Cadeia de imagens: específica do item -> imagem da categoria -> foto de acervo.
-// Se uma imagem ainda não foi gerada, o card usa a próxima automaticamente.
+import { IMAGENS_REAIS } from './imagens_reais';
+
+// Cadeia de imagens: foto real do catalogo -> imagem especifica do item ->
+// imagem da categoria -> foto de acervo.
+// Se uma imagem ainda nao existir, o card usa a proxima automaticamente.
 export const imagensDoItem = (item) => {
+  const real = IMAGENS_REAIS[item.nome];
   const especifica =
     item.imagem || FAMILIA_IMAGENS.find((f) => f.match.test(item.nome))?.img;
   return [
+    real,
     especifica,
     IMAGEM_CATEGORIA[item.categoria],
     IMAGEM_CATEGORIA_FALLBACK[item.categoria],

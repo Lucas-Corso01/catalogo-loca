@@ -20,7 +20,9 @@ Site/catálogo digital profissional de máquinas e equipamentos para locação d
 
 ## Implementado (09/10/2026)
 - [x] Header fixo amarelo (#FFC107) com logo oficial em destaque (h-14, ring, sombra) e botão WhatsApp grafite — pedido do usuário
-- [x] Catálogo sincronizado com a tabela oficial do cliente (09/10/2026): adicionados Gerador GG 10000 DTF Kawashima, Guincho de Coluna H-A 107-1 2100W e Cortador de Parede TS 420 Stihl — total 94 equipamentos + 6 serviços pesados. Preços da tabela NÃO entram no site (regra do brief)
+- [x] Catálogo sincronizado com a tabela oficial do cliente: adicionados Gerador GG 10000 DTF Kawashima, Guincho de Coluna H-A 107-1 2100W e Cortador de Parede TS 420 Stihl — 94 equipamentos + 6 serviços pesados. Preços NÃO entram no site (regra do brief)
+- [x] Fotos REAIS do catálogo PDF oficial do cliente: 90 fotos extraídas de `/tmp/catalogo_real.pdf`, emolduradas em canvas 4:3 branco sem cortes (`/app/frontend/public/assets/reais/`), mapeadas por nome em `src/data/imagens_reais.js`. Cards/modal/pesadas usam `object-contain` para nunca cortar. Script: `/app/scripts/extrair_fotos_pdf.py`
+- [x] Sem foto real (mantêm imagem gerada/acervo): Gerador Motomil MG 8000, Cortador de Asfalto e Concreto 350mm, Inserto Diamantado 0 AR Super, Broca SDS Plus 10mm, e os 6 serviços de Máquinas Pesadas (não estavam no PDF)
 - [x] Catálogo completo: 91 equipamentos em 6 categorias + 6 serviços de máquinas pesadas (nomes exatos do brief)
 - [x] Busca com normalização de acentos + filtros por categoria + contador de resultados + estado vazio
 - [x] Modal de detalhes por equipamento (shadcn Dialog)

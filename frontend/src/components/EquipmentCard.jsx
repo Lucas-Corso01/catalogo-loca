@@ -17,7 +17,7 @@ export const EquipmentCard = ({ item, onDetalhes }) => {
         type="button"
         data-testid={`equipment-image-btn-${item.id}`}
         onClick={() => onDetalhes(item)}
-        className="block h-44 w-full overflow-hidden bg-slate-100 focus:outline-none focus:ring-2 focus:ring-[#FFC107]"
+        className="block h-44 w-full overflow-hidden bg-white focus:outline-none focus:ring-2 focus:ring-[#FFC107]"
         aria-label={`Ver detalhes de ${item.nome}`}
       >
         <img
@@ -25,7 +25,7 @@ export const EquipmentCard = ({ item, onDetalhes }) => {
           onError={proxima}
           alt={item.nome}
           loading="lazy"
-          className="h-full w-full object-cover transition-transform duration-300 group-hover:scale-105"
+          className="h-full w-full object-contain transition-transform duration-300 group-hover:scale-105"
         />
       </button>
       <div className="flex flex-1 flex-col p-4">

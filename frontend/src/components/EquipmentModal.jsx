@@ -28,12 +28,12 @@ export const EquipmentModal = ({ item, onClose }) => {
         data-testid="equipment-modal"
         className="sm:max-w-lg p-0 overflow-hidden"
       >
-        <div className="h-64 w-full bg-slate-100">
+        <div className="h-64 w-full bg-white">
           <img
             src={fontes[indice]}
             onError={proxima}
             alt={item.nome}
-            className="h-full w-full object-cover"
+            className="h-full w-full object-contain"
           />
         </div>
         <div className="p-6">
