@@ -78,7 +78,6 @@ const ELETRICAS = [
 // ---------- JARDINAGEM ----------
 const JARDINAGEM = [
   'Cortador de Grama BFG53 3 Rodas Buffalo 6,5HP',
-  'Cortador de Grama Toyama 4HP Gasolina',
   'Cortador de Grama BFG40R Buffalo 4,0HP Gasolina',
   'Cortador de Grama BFGT53 Buffalo 6,5HP Tracionado',
   'Podador de Lança BFG 26 2T',
