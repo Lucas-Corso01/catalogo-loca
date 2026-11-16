@@ -51,7 +51,7 @@ export const EquipmentModal = ({ item, onClose }) => {
               {item.nome}
             </DialogTitle>
             <DialogDescription className="text-sm text-slate-600 text-left">
-              Equipamento revisado e pronto pra trabalhar. Solicite seu
+              Equipamento revisado e pronto para trabalhar. Solicite seu
               orçamento pelo WhatsApp — respondemos rápido.
             </DialogDescription>
           </DialogHeader>

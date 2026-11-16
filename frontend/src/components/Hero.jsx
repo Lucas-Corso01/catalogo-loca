@@ -30,7 +30,7 @@ export const Hero = () => (
         data-testid="hero-subtitle"
         className="mt-5 max-w-xl text-base sm:text-lg text-slate-300 leading-relaxed"
       >
-        Equipamento revisado e pronto pra trabalhar. Orçamento rápido pelo
+        Equipamento revisado e pronto para trabalhar. Orçamento rápido pelo
         WhatsApp, sem compromisso.
       </p>
       <div className="mt-8 flex flex-col sm:flex-row gap-3">

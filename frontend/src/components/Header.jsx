@@ -6,7 +6,6 @@ import { WhatsAppIcon } from './WhatsAppIcon';
 const LINKS = [
   { href: '#inicio', label: 'Início' },
   { href: '#catalogo', label: 'Catálogo' },
-  { href: '#sobre', label: 'Sobre' },
   { href: '#contato', label: 'Contato' },
 ];
 

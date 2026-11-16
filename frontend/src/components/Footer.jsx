@@ -22,7 +22,6 @@ export const Footer = () => (
         <nav className="flex flex-wrap items-center justify-center gap-5 text-sm text-slate-300">
           <a href="#inicio" data-testid="footer-link-inicio" className="hover:text-white transition-colors duration-200">Início</a>
           <a href="#catalogo" data-testid="footer-link-catalogo" className="hover:text-white transition-colors duration-200">Catálogo</a>
-          <a href="#sobre" data-testid="footer-link-sobre" className="hover:text-white transition-colors duration-200">Sobre</a>
           <a href="#contato" data-testid="footer-link-contato" className="hover:text-white transition-colors duration-200">Contato</a>
           <a
             href={whatsappLink(CONFIG.whatsappMsgGeral)}

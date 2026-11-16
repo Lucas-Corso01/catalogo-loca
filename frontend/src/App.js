@@ -4,7 +4,6 @@ import { Hero } from './components/Hero';
 import { Diferenciais } from './components/Diferenciais';
 import { Catalogo } from './components/Catalogo';
 import { MaquinasPesadas } from './components/MaquinasPesadas';
-import { Sobre } from './components/Sobre';
 import { Contato } from './components/Contato';
 import { Footer } from './components/Footer';
 import { WhatsAppFloat } from './components/WhatsAppFloat';
@@ -18,7 +17,6 @@ function App() {
         <Diferenciais />
         <Catalogo />
         <MaquinasPesadas />
-        <Sobre />
         <Contato />
       </main>
       <Footer />

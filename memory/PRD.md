@@ -22,7 +22,8 @@ Site/catálogo digital profissional de máquinas e equipamentos para locação d
 - [x] Header fixo amarelo (#FFC107) com logo oficial em destaque (h-14, ring, sombra) e botão WhatsApp grafite — pedido do usuário
 - [x] Catálogo sincronizado com a tabela oficial do cliente: adicionados Gerador GG 10000 DTF Kawashima, Guincho de Coluna H-A 107-1 2100W e Cortador de Parede TS 420 Stihl — 94 equipamentos + 6 serviços pesados. Preços NÃO entram no site (regra do brief)
 - [x] Fotos REAIS do catálogo PDF oficial do cliente: 90 fotos extraídas de `/tmp/catalogo_real.pdf`, emolduradas em canvas 4:3 branco sem cortes (`/app/frontend/public/assets/reais/`), mapeadas por nome em `src/data/imagens_reais.js`. Cards/modal/pesadas usam `object-contain` para nunca cortar. Script: `/app/scripts/extrair_fotos_pdf.py`
-- [x] Nova logo oficial (capacete azul/amarelo) substituída em header, footer, favicon e PDF (13/11/2025)
+- [x] Nova logo oficial (capacete azul/amarelo) substituída em header, footer, favicon e PDF
+- [x] Removida a seção "Quem somos/Sobre" (seção, link do menu e do rodapé); seção Máquinas Pesadas simplificada para lista em texto sem imagens ("Também alugamos máquinas de grande porte, como:" + 6 nomes + botão de orçamento); texto do hero ajustado para "pronto para trabalhar" (hero e modal)
 - [x] Removido "Cortador de Grama Toyama 4HP Gasolina" (Jardinagem = 9); adicionadas fotos reais enviadas pelo cliente: Gerador Motomil MG 8000, Cortador de Asfalto e Concreto 350mm, Inserto Diamantado 0 AR Super, Broca SDS Plus 10mm — total 93 equipamentos, todos com foto real. Máquinas Pesadas mantidas como estavam (pedido do cliente)
 - [x] Catálogo completo: 91 equipamentos em 6 categorias + 6 serviços de máquinas pesadas (nomes exatos do brief)
 - [x] Busca com normalização de acentos + filtros por categoria + contador de resultados + estado vazio
