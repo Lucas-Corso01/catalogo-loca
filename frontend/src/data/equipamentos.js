@@ -45,7 +45,7 @@ export const IMAGEM_CATEGORIA_FALLBACK = {
 };
 
 export const IMAGEM_HERO =
-  'https://images.unsplash.com/photo-1603465410243-af3e840367dd?crop=entropy&cs=srgb&fm=jpg&q=85&w=1600';
+  'https://customer-assets-wrfwihn1.emergentagent.net/job_catalogo-loca/artifacts/1b64846bfba0cb6c_image.png';
 export const IMAGEM_SOBRE =
   'https://images.unsplash.com/photo-1652396669401-db1bc4c4457d?crop=entropy&cs=srgb&fm=jpg&q=85&w=1200';
 

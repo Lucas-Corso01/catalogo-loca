@@ -9,6 +9,7 @@ export const Hero = () => (
       alt=""
       aria-hidden="true"
       className="absolute inset-0 h-full w-full object-cover opacity-40"
+      style={{ objectPosition: 'center 68%' }}
     />
     <div className="absolute inset-0 bg-gradient-to-r from-slate-900/95 via-slate-900/80 to-slate-900/40" />
 

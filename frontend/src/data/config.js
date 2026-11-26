@@ -18,7 +18,7 @@ export const CONFIG = {
 
   // Dados de contato exibidos na seção Contato (edite livremente)
   telefone: '(54) 9.9939-3686',
-  email: 'contato@locaequipamentos.com.br',
+  email: 'locaequipamentos8@gmail.com',
   endereco: 'Sarandi - RS (endereço a definir)',
   horario: 'Seg. a sex. das 7h30 às 18h • Sáb. das 7h30 às 12h',
   regiao: 'Sarandi - RS e região',
