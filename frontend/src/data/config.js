@@ -19,8 +19,8 @@ export const CONFIG = {
   // Dados de contato exibidos na seção Contato (edite livremente)
   telefone: '(54) 9.9939-3686',
   email: 'locaequipamentos8@gmail.com',
-  endereco: 'Sarandi - RS (endereço a definir)',
-  horario: 'Seg. a sex. das 7h30 às 18h • Sáb. das 7h30 às 12h',
+  endereco: 'Rua Senador Alberto Pasqualini, 1451 - Centro, Sarandi - RS',
+  horario: 'Seg. a sex. das 8h às 18h • Sáb. das 8h às 12h',
   regiao: 'Sarandi - RS e região',
 
   // Texto institucional da seção "Sobre a LOCA" (edite livremente)

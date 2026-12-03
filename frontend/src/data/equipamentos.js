@@ -123,6 +123,7 @@ const OBRAS = [
   'Cortador de Parede TS 420 Stihl',
   'Politriz de Pisos/Cantos FP3 Eberle 4 CV 220V',
   'Alisadora de Superfície Simples GX270 Honda',
+  'Nível a Laser com Tripé e Mira',
 ];
 
 // ---------- PINTURA ----------
@@ -175,7 +176,7 @@ export const MAQUINAS_PESADAS = [
   },
   {
     nome: 'Caminhão Munk',
-    detalhe: 'Içamento, cesto e paleteira',
+    detalhe: 'Içamento e cesto',
     imagem: '/assets/itens/caminhao-munk.png',
   },
   {

@@ -41,6 +41,7 @@ export const IMAGENS_REAIS = {
   "Cortador de Asfalto e Concreto 350mm Gasolina": '/assets/reais/cortador-de-asfalto-e-concreto-350mm-gasolina.jpg',
   "Inserto Diamantado 0 AR Super": '/assets/reais/inserto-diamantado-0-ar-super.jpg',
   "Broca SDS Plus 10mm x 210mm": '/assets/reais/broca-sds-plus-10mm-x-210mm.jpg',
+  "Nível a Laser com Tripé e Mira": '/assets/reais/nivel-a-laser-com-tripe-e-mira.jpg',
   "Gerador BFGE 13.000 kVA Buffalo Gasolina": '/assets/reais/gerador-bfge-13-000kva-bufalo-gasolina.jpg',
   "Gerador BFGE 6.500 kVA Buffalo Diesel": '/assets/reais/gerador-bfge-6-500kva-bufalo-diesel.jpg',
   "Gerador GG 10000 DTF Kawashima Gasolina": '/assets/reais/gerador-gg-10000-dtf-kawashima-gasolina.jpg',
