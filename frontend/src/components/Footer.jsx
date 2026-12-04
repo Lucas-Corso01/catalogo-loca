@@ -1,13 +1,15 @@
 import { CONFIG, whatsappLink } from '../data/config';
 import { WhatsAppIcon } from './WhatsAppIcon';
 
+const BASE = process.env.PUBLIC_URL || '';
+
 export const Footer = () => (
   <footer data-testid="footer" className="bg-slate-900 py-10">
     <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div className="flex flex-col md:flex-row items-center justify-between gap-6">
         <div className="flex items-center gap-3">
           <img
-            src="/assets/logo.png"
+            src={`${BASE}/assets/logo.png`}
             alt="LOCA Equipamentos"
             className="h-10 w-10 rounded-lg object-cover"
           />

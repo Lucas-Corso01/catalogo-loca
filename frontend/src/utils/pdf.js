@@ -3,13 +3,15 @@ import autoTable from 'jspdf-autotable';
 import { CONFIG } from '../data/config';
 import { CATEGORIAS, EQUIPAMENTOS, MAQUINAS_PESADAS } from '../data/equipamentos';
 
+const BASE = process.env.PUBLIC_URL || '';
+
 const GRAFITE = [31, 41, 55];
 const AMARELO = [255, 193, 7];
 const AZUL = [30, 58, 138];
 
 const carregarLogo = async () => {
   try {
-    const resp = await fetch('/assets/logo.png');
+    const resp = await fetch(`${BASE}/assets/logo.png`);
     const blob = await resp.blob();
     return await new Promise((resolve) => {
       const reader = new FileReader();

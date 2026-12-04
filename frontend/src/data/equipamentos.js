@@ -1,3 +1,6 @@
+// Prefixo público (necessário para GitHub Pages: /catalogo-loca)
+export const BASE = process.env.PUBLIC_URL || '';
+
 // ============================================================
 // CATÁLOGO DE EQUIPAMENTOS — LOCA Equipamentos
 // Para adicionar/remover itens, edite as listas abaixo.
@@ -17,13 +20,13 @@ export const CATEGORIAS = [
 
 // Imagem local gerada por categoria (fallback automático para foto de acervo)
 export const IMAGEM_CATEGORIA = {
-  domestico: '/assets/categorias/domestico.png',
-  eletricas: '/assets/categorias/eletricas.png',
-  jardinagem: '/assets/categorias/jardinagem.png',
-  obras: '/assets/categorias/obras.png',
-  pintura: '/assets/categorias/pintura.png',
-  ferramentas: '/assets/categorias/ferramentas.png',
-  pesadas: '/assets/categorias/pesadas.png',
+  domestico: BASE + '/assets/categorias/domestico.png',
+  eletricas: BASE + '/assets/categorias/eletricas.png',
+  jardinagem: BASE + '/assets/categorias/jardinagem.png',
+  obras: BASE + '/assets/categorias/obras.png',
+  pintura: BASE + '/assets/categorias/pintura.png',
+  ferramentas: BASE + '/assets/categorias/ferramentas.png',
+  pesadas: BASE + '/assets/categorias/pesadas.png',
 };
 
 // Fotos de acervo usadas como fallback caso a imagem local não exista
@@ -44,8 +47,7 @@ export const IMAGEM_CATEGORIA_FALLBACK = {
     'https://images.unsplash.com/photo-1575642975010-983c53b3eeb9?crop=entropy&cs=srgb&fm=jpg&q=85&w=800',
 };
 
-export const IMAGEM_HERO =
-  'https://customer-assets-wrfwihn1.emergentagent.net/job_catalogo-loca/artifacts/1b64846bfba0cb6c_image.png';
+export const IMAGEM_HERO = BASE + '/assets/hero.png';
 export const IMAGEM_SOBRE =
   'https://images.unsplash.com/photo-1652396669401-db1bc4c4457d?crop=entropy&cs=srgb&fm=jpg&q=85&w=1200';
 
@@ -172,32 +174,32 @@ export const MAQUINAS_PESADAS = [
   {
     nome: 'Retroescavadeira',
     detalhe: 'Concha, rompedor e broca helicoidal',
-    imagem: '/assets/itens/retroescavadeira.png',
+    imagem: BASE + '/assets/itens/retroescavadeira.png',
   },
   {
     nome: 'Caminhão Munk',
     detalhe: 'Içamento e cesto',
-    imagem: '/assets/itens/caminhao-munk.png',
+    imagem: BASE + '/assets/itens/caminhao-munk.png',
   },
   {
     nome: 'PTA (Plataforma de Trabalho Aéreo)',
     detalhe: 'Trabalho em altura com segurança',
-    imagem: '/assets/itens/pta.png',
+    imagem: BASE + '/assets/itens/pta.png',
   },
   {
     nome: 'Máquinas de Polimento de Piso',
     detalhe: 'Simples, dupla pequena e dupla grande',
-    imagem: '/assets/itens/polimento-piso.png',
+    imagem: BASE + '/assets/itens/polimento-piso.png',
   },
   {
     nome: 'Caminhão Basculante',
     detalhe: 'Toco e truck',
-    imagem: '/assets/itens/caminhao-basculante.png',
+    imagem: BASE + '/assets/itens/caminhao-basculante.png',
   },
   {
     nome: 'Containers de 6,00 m',
     detalhe: 'Escritório com banheiro, obra/materiais e vestiário de obra',
-    imagem: '/assets/itens/container.png',
+    imagem: BASE + '/assets/itens/container.png',
   },
 ];
 
@@ -205,56 +207,56 @@ export const MAQUINAS_PESADAS = [
 // /app/scripts/gerar_imagens_itens.py para gerar as que faltarem).
 // A primeira regra que combinar com o nome do item é usada.
 export const FAMILIA_IMAGENS = [
-  { match: /lavadora/i, img: '/assets/itens/lavadora-pressao.png' },
-  { match: /aspirador/i, img: '/assets/itens/aspirador.png' },
-  { match: /esmerilhadeira/i, img: '/assets/itens/esmerilhadeira.png' },
-  { match: /parafusadeira/i, img: '/assets/itens/parafusadeira.png' },
-  { match: /furadeira de impacto/i, img: '/assets/itens/furadeira-impacto.png' },
-  { match: /lixadeira de cinta/i, img: '/assets/itens/lixadeira-cinta.png' },
-  { match: /lixadeira orbital/i, img: '/assets/itens/lixadeira-orbital.png' },
-  { match: /lixadeira roto/i, img: '/assets/itens/lixadeira-roto.png' },
-  { match: /plaina/i, img: '/assets/itens/plaina.png' },
-  { match: /politriz\/lixadeira/i, img: '/assets/itens/politriz.png' },
-  { match: /serra circular/i, img: '/assets/itens/serra-circular.png' },
-  { match: /serra de corte r[aá]pido/i, img: '/assets/itens/serra-corte-rapido.png' },
-  { match: /serra esquadria/i, img: '/assets/itens/serra-esquadria.png' },
-  { match: /serra m[aá]rmore/i, img: '/assets/itens/serra-marmore.png' },
-  { match: /serra tico/i, img: '/assets/itens/serra-tico-tico.png' },
-  { match: /cortador de grama/i, img: '/assets/itens/cortador-grama.png' },
-  { match: /podador/i, img: '/assets/itens/podador.png' },
-  { match: /rachador/i, img: '/assets/itens/rachador-lenha.png' },
-  { match: /motosserra/i, img: '/assets/itens/motosserra.png' },
-  { match: /ro[cç]adeira/i, img: '/assets/itens/rocadeira.png' },
-  { match: /soprador costal/i, img: '/assets/itens/soprador-costal.png' },
-  { match: /soprador/i, img: '/assets/itens/soprador.png' },
-  { match: /andaime|guarda-corpo|diagonal/i, img: '/assets/itens/andaime.png' },
-  { match: /rod[ií]zio/i, img: '/assets/itens/rodizio.png' },
-  { match: /escora|sapata/i, img: '/assets/itens/escora-sapata.png' },
-  { match: /betoneira/i, img: '/assets/itens/betoneira.png' },
-  { match: /compactador|placa vibrat[oó]ria/i, img: '/assets/itens/compactador.png' },
-  { match: /vibrador de concreto/i, img: '/assets/itens/vibrador-concreto.png' },
-  { match: /r[eé]gua vibrat[oó]ria/i, img: '/assets/itens/regua-vibratoria.png' },
-  { match: /gerador/i, img: '/assets/itens/gerador.png' },
-  { match: /martelete/i, img: '/assets/itens/martelete.png' },
-  { match: /martelo rompedor/i, img: '/assets/itens/martelo-rompedor.png' },
-  { match: /motobomba/i, img: '/assets/itens/motobomba.png' },
-  { match: /perfurador de solo/i, img: '/assets/itens/perfurador-solo.png' },
-  { match: /guincho/i, img: '/assets/itens/guincho-coluna.png' },
-  { match: /cortador de parede/i, img: '/assets/itens/cortador-parede.png' },
-  { match: /cortador de asfalto/i, img: '/assets/itens/cortador-asfalto.png' },
-  { match: /politriz de pisos/i, img: '/assets/itens/politriz-piso.png' },
-  { match: /alisadora/i, img: '/assets/itens/alisadora.png' },
-  { match: /escada/i, img: '/assets/itens/escada.png' },
-  { match: /airless/i, img: '/assets/itens/airless.png' },
-  { match: /compressor/i, img: '/assets/itens/compressor.png' },
-  { match: /ponteiro|ponteira|talhadeira/i, img: '/assets/itens/ponteiro-talhadeira.png' },
-  { match: /inserto/i, img: '/assets/itens/inserto.png' },
-  { match: /discos de lixa/i, img: '/assets/itens/lixa-discos.png' },
-  { match: /broca/i, img: '/assets/itens/broca-sds.png' },
-  { match: /disco de corte/i, img: '/assets/itens/disco-corte.png' },
-  { match: /disco diamantado/i, img: '/assets/itens/disco-diamantado.png' },
-  { match: /l[aâ]mina/i, img: '/assets/itens/laminas-serra.png' },
-  { match: /ponta ph2/i, img: '/assets/itens/ponta-ph2.png' },
+  { match: /lavadora/i, img: BASE + '/assets/itens/lavadora-pressao.png' },
+  { match: /aspirador/i, img: BASE + '/assets/itens/aspirador.png' },
+  { match: /esmerilhadeira/i, img: BASE + '/assets/itens/esmerilhadeira.png' },
+  { match: /parafusadeira/i, img: BASE + '/assets/itens/parafusadeira.png' },
+  { match: /furadeira de impacto/i, img: BASE + '/assets/itens/furadeira-impacto.png' },
+  { match: /lixadeira de cinta/i, img: BASE + '/assets/itens/lixadeira-cinta.png' },
+  { match: /lixadeira orbital/i, img: BASE + '/assets/itens/lixadeira-orbital.png' },
+  { match: /lixadeira roto/i, img: BASE + '/assets/itens/lixadeira-roto.png' },
+  { match: /plaina/i, img: BASE + '/assets/itens/plaina.png' },
+  { match: /politriz\/lixadeira/i, img: BASE + '/assets/itens/politriz.png' },
+  { match: /serra circular/i, img: BASE + '/assets/itens/serra-circular.png' },
+  { match: /serra de corte r[aá]pido/i, img: BASE + '/assets/itens/serra-corte-rapido.png' },
+  { match: /serra esquadria/i, img: BASE + '/assets/itens/serra-esquadria.png' },
+  { match: /serra m[aá]rmore/i, img: BASE + '/assets/itens/serra-marmore.png' },
+  { match: /serra tico/i, img: BASE + '/assets/itens/serra-tico-tico.png' },
+  { match: /cortador de grama/i, img: BASE + '/assets/itens/cortador-grama.png' },
+  { match: /podador/i, img: BASE + '/assets/itens/podador.png' },
+  { match: /rachador/i, img: BASE + '/assets/itens/rachador-lenha.png' },
+  { match: /motosserra/i, img: BASE + '/assets/itens/motosserra.png' },
+  { match: /ro[cç]adeira/i, img: BASE + '/assets/itens/rocadeira.png' },
+  { match: /soprador costal/i, img: BASE + '/assets/itens/soprador-costal.png' },
+  { match: /soprador/i, img: BASE + '/assets/itens/soprador.png' },
+  { match: /andaime|guarda-corpo|diagonal/i, img: BASE + '/assets/itens/andaime.png' },
+  { match: /rod[ií]zio/i, img: BASE + '/assets/itens/rodizio.png' },
+  { match: /escora|sapata/i, img: BASE + '/assets/itens/escora-sapata.png' },
+  { match: /betoneira/i, img: BASE + '/assets/itens/betoneira.png' },
+  { match: /compactador|placa vibrat[oó]ria/i, img: BASE + '/assets/itens/compactador.png' },
+  { match: /vibrador de concreto/i, img: BASE + '/assets/itens/vibrador-concreto.png' },
+  { match: /r[eé]gua vibrat[oó]ria/i, img: BASE + '/assets/itens/regua-vibratoria.png' },
+  { match: /gerador/i, img: BASE + '/assets/itens/gerador.png' },
+  { match: /martelete/i, img: BASE + '/assets/itens/martelete.png' },
+  { match: /martelo rompedor/i, img: BASE + '/assets/itens/martelo-rompedor.png' },
+  { match: /motobomba/i, img: BASE + '/assets/itens/motobomba.png' },
+  { match: /perfurador de solo/i, img: BASE + '/assets/itens/perfurador-solo.png' },
+  { match: /guincho/i, img: BASE + '/assets/itens/guincho-coluna.png' },
+  { match: /cortador de parede/i, img: BASE + '/assets/itens/cortador-parede.png' },
+  { match: /cortador de asfalto/i, img: BASE + '/assets/itens/cortador-asfalto.png' },
+  { match: /politriz de pisos/i, img: BASE + '/assets/itens/politriz-piso.png' },
+  { match: /alisadora/i, img: BASE + '/assets/itens/alisadora.png' },
+  { match: /escada/i, img: BASE + '/assets/itens/escada.png' },
+  { match: /airless/i, img: BASE + '/assets/itens/airless.png' },
+  { match: /compressor/i, img: BASE + '/assets/itens/compressor.png' },
+  { match: /ponteiro|ponteira|talhadeira/i, img: BASE + '/assets/itens/ponteiro-talhadeira.png' },
+  { match: /inserto/i, img: BASE + '/assets/itens/inserto.png' },
+  { match: /discos de lixa/i, img: BASE + '/assets/itens/lixa-discos.png' },
+  { match: /broca/i, img: BASE + '/assets/itens/broca-sds.png' },
+  { match: /disco de corte/i, img: BASE + '/assets/itens/disco-corte.png' },
+  { match: /disco diamantado/i, img: BASE + '/assets/itens/disco-diamantado.png' },
+  { match: /l[aâ]mina/i, img: BASE + '/assets/itens/laminas-serra.png' },
+  { match: /ponta ph2/i, img: BASE + '/assets/itens/ponta-ph2.png' },
 ];
 
 // ---------- Lista única do catálogo ----------

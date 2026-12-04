@@ -3,6 +3,8 @@ import { Menu, X } from 'lucide-react';
 import { CONFIG, whatsappLink } from '../data/config';
 import { WhatsAppIcon } from './WhatsAppIcon';
 
+const BASE = process.env.PUBLIC_URL || '';
+
 const LINKS = [
   { href: '#inicio', label: 'Início' },
   { href: '#catalogo', label: 'Catálogo' },
@@ -21,7 +23,7 @@ export const Header = () => {
         <div className="flex items-center justify-between h-20">
           <a href="#inicio" className="flex items-center gap-3" data-testid="header-logo-link">
             <img
-              src="/assets/logo.png"
+              src={`${BASE}/assets/logo.png`}
               alt="LOCA Equipamentos"
               className="h-14 w-14 rounded-xl object-cover shadow-lg ring-2 ring-slate-900/20"
             />
